@@ -79,9 +79,10 @@
         },
         {
           "label": "Appraisal",
-          "date": "TBD",
-          "status": "not_started",
-          "note": "The appraiser needs access. Same prep as a showing."
+          "date": "Mon, Nov 30",
+          "status": "done",
+          "note": "Done. Waiting on the report from the buyer's lender.",
+          "start": "2026-11-30"
         },
         {
           "label": "Buyer's loan approval",
