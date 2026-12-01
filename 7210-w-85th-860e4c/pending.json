@@ -43,9 +43,17 @@
           "date": "Fri, Nov 27 at 2:00 pm",
           "status": "done",
           "start": "2026-11-27T14:00",
-          "note": "Done. The buyer's inspection period ends Thu, Dec 3.",
+          "note": "Done.",
           "minutes": 180,
           "location": "7210 W 85th St, Overland Park, KS 66212"
+        },
+        {
+          "label": "Buyer's inspection period ends",
+          "date": "Thu, Dec 3",
+          "status": "scheduled",
+          "start": "2026-12-03",
+          "note": "The buyer has until the end of this day to send any repair requests. If nothing comes in, we move ahead as-is.",
+          "info": "The buyer's deadline to finish inspections and ask for repairs or credits. After this, the inspection side of the deal is settled."
         },
         {
           "label": "Inspection resolution signed",
