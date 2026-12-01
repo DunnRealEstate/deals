@@ -118,11 +118,13 @@
         },
         {
           "label": "Sign your closing documents",
-          "date": "Tue, Dec 8, morning",
+          "date": "Tue, Dec 8 at 10:00 am",
           "status": "scheduled",
-          "start": "2026-12-08",
-          "note": "You can sign a couple days early. Plan on about 45 minutes at Platinum Title with Cristin Hartranft. Exact time to be confirmed. Bring a photo ID.",
-          "info": "Sellers can sign their side ahead of the closing date. The sale still officially closes on closing day."
+          "start": "2026-12-08T10:00",
+          "note": "Platinum Title, 10895 Lowell Ave, Suite 120, Overland Park, with Cristin Hartranft. Plan on about 45 minutes. Bring a photo ID.",
+          "info": "Sellers can sign their side ahead of the closing date. The sale still officially closes on closing day.",
+          "minutes": 45,
+          "location": "Platinum Title, 10895 Lowell Ave Suite 120, Overland Park, KS 66210"
         },
         {
           "label": "Closing & possession",
