@@ -2,7 +2,7 @@
   "side": "seller",
   "property_address": "7210 W 85th St, Overland Park, KS 66212",
   "client_names": "Katelyn & Stephen Bell",
-  "generated_date": "November 30, 2026",
+  "generated_date": "December 1, 2026",
   "intro_text": "We're under contract. This is everything between now and closing, what's done and what's coming. It's a quick one, about two and a half weeks, so I'll keep this updated as dates land. Check back whenever you want to know where things stand.",
   "key_dates": [
     {
@@ -65,8 +65,9 @@
       "milestones": [
         {
           "label": "Title commitment",
-          "date": "TBD",
-          "status": "not_started"
+          "date": "Mon, Nov 30",
+          "status": "done",
+          "start": "2026-11-30"
         },
         {
           "label": "Appraisal",
@@ -107,11 +108,19 @@
           "status": "not_started"
         },
         {
+          "label": "Sign your closing documents",
+          "date": "Tue, Dec 8, morning",
+          "status": "scheduled",
+          "start": "2026-12-08",
+          "note": "You can sign a couple days early. Plan on about 45 minutes at Platinum Title with Cristin Hartranft. Exact time to be confirmed. Bring a photo ID.",
+          "info": "Sellers can sign their side ahead of the closing date. The sale still officially closes on closing day."
+        },
+        {
           "label": "Closing & possession",
           "date": "Thu, Dec 10",
           "status": "scheduled",
           "start": "2026-12-10",
-          "note": "At Platinum Title. Time TBD. The buyer gets keys once the loan funds."
+          "note": "You'll sign ahead of time on Dec 8, so there's nothing for you to attend. The buyer gets keys once their loan funds."
         }
       ]
     }
@@ -138,8 +147,8 @@
     },
     {
       "role": "Title / Escrow",
-      "name": "Platinum Title",
-      "contact": "913-491-5001"
+      "name": "Cristin Hartranft, Platinum Title",
+      "contact": "913-491-5001 · cristin@platinumtitlellc.com"
     }
   ],
   "note_text": "Dates are estimates and can shift with lender, appraisal, and title timelines. I'll update this page as things move, so there's no need to track any of this yourself.",
