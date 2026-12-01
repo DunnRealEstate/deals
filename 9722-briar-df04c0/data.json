@@ -2,18 +2,13 @@
   "side": "buyer",
   "property_address": "9722 Briar St, Overland Park, KS 66207",
   "client_names": "Ryley & Sydney Haas",
-  "generated_date": "November 23, 2026",
+  "generated_date": "December 1, 2026",
   "intro_text": "Here's everything between now and getting your keys. A lot of these dates don't exist yet, and that's normal this early. I'll fill them in as they land, so check back whenever you want to know where things stand.",
   "key_dates": [
     {
-      "label": "Inspections",
-      "value": "Mon, Nov 30",
-      "sub": "9:00 am, Golden Home Inspections"
-    },
-    {
-      "label": "Inspections By",
+      "label": "Inspection Period Ends",
       "value": "Thu, Dec 3",
-      "sub": "End of inspection period"
+      "sub": "Repair requests due to the sellers"
     },
     {
       "label": "Closing",
@@ -48,8 +43,8 @@
         {
           "label": "Inspections",
           "date": "Mon, Nov 30 at 9:00 am",
-          "status": "scheduled",
-          "note": "Golden Home Inspections: whole house, termite (WDO), and sewer scope. You're welcome to be there, or come at the end for the summary.",
+          "status": "done",
+          "note": "Done. Golden Home Inspections did the whole house and termite (WDO), and the sewer scope report is in.",
           "start": "2026-11-30T09:00",
           "minutes": 180,
           "location": "9722 Briar St, Overland Park, KS 66207"
@@ -79,12 +74,13 @@
           "label": "Appraisal",
           "date": "TBD",
           "status": "not_started",
-          "note": "Tanner orders this after the inspection period ends."
+          "note": "Your lender orders this after the inspection period ends."
         },
         {
           "label": "Loan approval",
           "date": "TBD",
-          "status": "not_started"
+          "status": "in_progress",
+          "note": "Your file is with Klinger Home Loans underwriting."
         },
         {
           "label": "Title commitment",
@@ -153,6 +149,11 @@
       "role": "Transaction Coordinator",
       "name": "Sarah Fourt",
       "contact": "sarah@executiveassistkc.com"
+    },
+    {
+      "role": "Lender",
+      "name": "Matt Klinger, Klinger Home Loans",
+      "contact": "(913) 486-4134 · matt@klingerhomeloans.com"
     },
     {
       "role": "Title / Escrow",

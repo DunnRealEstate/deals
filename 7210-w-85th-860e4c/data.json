@@ -2,13 +2,13 @@
   "side": "seller",
   "property_address": "7210 W 85th St, Overland Park, KS 66212",
   "client_names": "Katelyn & Stephen Bell",
-  "generated_date": "November 27, 2026",
+  "generated_date": "December 1, 2026",
   "intro_text": "We're under contract. This is everything between now and closing, what's done and what's coming. It's a quick one, about two and a half weeks, so I'll keep this updated as dates land. Check back whenever you want to know where things stand.",
   "key_dates": [
     {
-      "label": "Inspections",
-      "value": "Fri, Nov 27",
-      "sub": "2:00 pm, buyer's inspector"
+      "label": "Inspection Period Ends",
+      "value": "Thu, Dec 3",
+      "sub": "End of buyer's inspection period"
     },
     {
       "label": "Loan Approval By",
@@ -41,11 +41,19 @@
         {
           "label": "Buyer's inspections",
           "date": "Fri, Nov 27 at 2:00 pm",
-          "status": "scheduled",
+          "status": "done",
           "start": "2026-11-27T14:00",
-          "note": "The buyer's inspection period ends Thu, Dec 3.",
+          "note": "Done.",
           "minutes": 180,
           "location": "7210 W 85th St, Overland Park, KS 66212"
+        },
+        {
+          "label": "Buyer's inspection period ends",
+          "date": "Thu, Dec 3",
+          "status": "scheduled",
+          "start": "2026-12-03",
+          "note": "The buyer has until the end of this day to send any repair requests. If nothing comes in, we move ahead as-is.",
+          "info": "The buyer's deadline to finish inspections and ask for repairs or credits. After this, the inspection side of the deal is settled."
         },
         {
           "label": "Inspection resolution signed",
@@ -65,14 +73,16 @@
       "milestones": [
         {
           "label": "Title commitment",
-          "date": "TBD",
-          "status": "not_started"
+          "date": "Mon, Nov 30",
+          "status": "done",
+          "start": "2026-11-30"
         },
         {
           "label": "Appraisal",
-          "date": "TBD",
-          "status": "not_started",
-          "note": "The appraiser needs access. Same prep as a showing."
+          "date": "Mon, Nov 30",
+          "status": "done",
+          "note": "Done. Waiting on the report from the buyer's lender.",
+          "start": "2026-11-30"
         },
         {
           "label": "Buyer's loan approval",
@@ -107,11 +117,21 @@
           "status": "not_started"
         },
         {
+          "label": "Sign your closing documents",
+          "date": "Tue, Dec 8 at 10:00 am",
+          "status": "scheduled",
+          "start": "2026-12-08T10:00",
+          "note": "Platinum Title, 10895 Lowell Ave, Suite 120, Overland Park, with Cristin Hartranft. Plan on about 45 minutes. Bring a photo ID.",
+          "info": "Sellers can sign their side ahead of the closing date. The sale still officially closes on closing day.",
+          "minutes": 45,
+          "location": "Platinum Title, 10895 Lowell Ave Suite 120, Overland Park, KS 66210"
+        },
+        {
           "label": "Closing & possession",
           "date": "Thu, Dec 10",
           "status": "scheduled",
           "start": "2026-12-10",
-          "note": "At Platinum Title. Time TBD. The buyer gets keys once the loan funds."
+          "note": "You'll sign ahead of time on Dec 8, so there's nothing for you to attend. The buyer gets keys once their loan funds."
         }
       ]
     }
@@ -138,8 +158,8 @@
     },
     {
       "role": "Title / Escrow",
-      "name": "Platinum Title",
-      "contact": "913-491-5001"
+      "name": "Cristin Hartranft, Platinum Title",
+      "contact": "913-491-5001 · cristin@platinumtitlellc.com"
     }
   ],
   "note_text": "Dates are estimates and can shift with lender, appraisal, and title timelines. I'll update this page as things move, so there's no need to track any of this yourself.",
