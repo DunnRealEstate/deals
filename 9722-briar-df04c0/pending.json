@@ -6,11 +6,6 @@
   "intro_text": "Here's everything between now and getting your keys. A lot of these dates don't exist yet, and that's normal this early. I'll fill them in as they land, so check back whenever you want to know where things stand.",
   "key_dates": [
     {
-      "label": "Inspection Period Ends",
-      "value": "Thu, Dec 3",
-      "sub": "Repair requests due to the sellers"
-    },
-    {
       "label": "Closing",
       "value": "Thu, Dec 31",
       "sub": "At Platinum Title, keys at funding"
@@ -35,10 +30,10 @@
         },
         {
           "label": "Inspection period",
-          "date": "Ends Thu, Dec 3",
-          "status": "in_progress",
+          "date": "Ended Thu, Dec 3",
+          "status": "done",
           "start": "2026-12-03",
-          "note": "Every inspection needs to be done and your repair request sent to the sellers by this date."
+          "note": "Done. Your repair request went to the sellers before the deadline."
         },
         {
           "label": "Inspections",
