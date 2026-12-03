@@ -2,7 +2,7 @@
   "side": "buyer",
   "property_address": "9722 Briar St, Overland Park, KS 66207",
   "client_names": "Ryley & Sydney Haas",
-  "generated_date": "December 2, 2026",
+  "generated_date": "December 3, 2026",
   "intro_text": "Here's everything between now and getting your keys. A lot of these dates don't exist yet, and that's normal this early. I'll fill them in as they land, so check back whenever you want to know where things stand.",
   "key_dates": [
     {
@@ -53,7 +53,7 @@
           "label": "Inspection resolution signed",
           "date": "TBD",
           "status": "in_progress",
-          "note": "Your repair request went to the sellers' agent on Dec 1, asking for a credit to cover the items you flagged. Waiting on their response."
+          "note": "Your repair request went to the sellers' agent on Dec 1, asking for a credit to cover the items you flagged. She's reviewing it with the sellers now. Waiting on their response."
         },
         {
           "label": "Seller's agreed repairs completed",
