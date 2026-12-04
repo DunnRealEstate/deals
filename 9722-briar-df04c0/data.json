@@ -2,14 +2,9 @@
   "side": "buyer",
   "property_address": "9722 Briar St, Overland Park, KS 66207",
   "client_names": "Ryley & Sydney Haas",
-  "generated_date": "December 1, 2026",
+  "generated_date": "December 3, 2026",
   "intro_text": "Here's everything between now and getting your keys. A lot of these dates don't exist yet, and that's normal this early. I'll fill them in as they land, so check back whenever you want to know where things stand.",
   "key_dates": [
-    {
-      "label": "Inspection Period Ends",
-      "value": "Thu, Dec 3",
-      "sub": "Repair requests due to the sellers"
-    },
     {
       "label": "Closing",
       "value": "Thu, Dec 31",
@@ -35,10 +30,10 @@
         },
         {
           "label": "Inspection period",
-          "date": "Ends Thu, Dec 3",
-          "status": "in_progress",
+          "date": "Ended Thu, Dec 3",
+          "status": "done",
           "start": "2026-12-03",
-          "note": "Every inspection needs to be done and sent to the sellers by this date. Pick your inspector and I'll get it all scheduled."
+          "note": "Done. Your repair request went to the sellers before the deadline."
         },
         {
           "label": "Inspections",
@@ -52,7 +47,8 @@
         {
           "label": "Inspection resolution signed",
           "date": "TBD",
-          "status": "not_started"
+          "status": "in_progress",
+          "note": "Your repair request went to the sellers' agent on Dec 1, asking for a credit to cover the items you flagged. She's reviewing it with the sellers now. Waiting on their response."
         },
         {
           "label": "Seller's agreed repairs completed",
@@ -80,7 +76,7 @@
           "label": "Loan approval",
           "date": "TBD",
           "status": "in_progress",
-          "note": "Your file is with Klinger Home Loans underwriting."
+          "note": "Conditionally approved Dec 2. Klinger Home Loans is wrapping up the final items with you now."
         },
         {
           "label": "Title commitment",

@@ -26,14 +26,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-offer-accepted@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Offer accepted (7210 W 85th St)
 END:VEVENT
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-buyer-s-earnest-money-deposited@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Buyer's earnest money deposited (7210 W 85th St)
@@ -41,7 +41,7 @@ DESCRIPTION:$2\,500 to Platinum Title.
 END:VEVENT
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-buyer-s-inspections@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;TZID=America/Chicago:20261127T140000
 DTEND;TZID=America/Chicago:20261127T170000
 SUMMARY:Buyer's inspections (7210 W 85th St)
@@ -50,22 +50,22 @@ LOCATION:7210 W 85th St\, Overland Park\, KS 66212
 END:VEVENT
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-buyer-s-inspection-period-ends@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Buyer's inspection period ends (7210 W 85th St)
-DESCRIPTION:The buyer has until the end of this day to send any repair requests. If nothing comes in\, we move ahead as-is.
+DESCRIPTION:The buyer sent their repair request on Dec 2.
 END:VEVENT
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-title-commitment@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Title commitment (7210 W 85th St)
 END:VEVENT
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-appraisal@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Appraisal (7210 W 85th St)
@@ -73,7 +73,7 @@ DESCRIPTION:Done. Waiting on the report from the buyer's lender.
 END:VEVENT
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-buyer-s-loan-approval@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Buyer's loan approval (7210 W 85th St)
@@ -81,16 +81,16 @@ DESCRIPTION:This one's on the buyer's lender. I'll update it as soon as I hear.
 END:VEVENT
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-sign-your-closing-documents@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;TZID=America/Chicago:20261208T100000
 DTEND;TZID=America/Chicago:20261208T104500
 SUMMARY:Sign your closing documents (7210 W 85th St)
-DESCRIPTION:Platinum Title\, 10895 Lowell Ave\, Suite 120\, Overland Park\, with Cristin Hartranft. Plan on about 45 minutes. Bring a photo ID.
-LOCATION:Platinum Title\, 10895 Lowell Ave Suite 120\, Overland Park\, KS 66210
+DESCRIPTION:Platinum Title\, 10895 Lowell Ave\, Suite 100\, Overland Park (APEX 2 Building)\, with Cristin Hartranft. Plan on about 45 minutes. Bring your driver's licenses and a blank check or account info for your proceeds.
+LOCATION:Platinum Title\, 10895 Lowell Ave Suite 100\, Overland Park\, KS 66210
 END:VEVENT
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-closing-possession@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closing & possession (7210 W 85th St)

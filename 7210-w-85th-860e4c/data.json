@@ -2,18 +2,18 @@
   "side": "seller",
   "property_address": "7210 W 85th St, Overland Park, KS 66212",
   "client_names": "Katelyn & Stephen Bell",
-  "generated_date": "December 1, 2026",
+  "generated_date": "December 3, 2026",
   "intro_text": "We're under contract. This is everything between now and closing, what's done and what's coming. It's a quick one, about two and a half weeks, so I'll keep this updated as dates land. Check back whenever you want to know where things stand.",
   "key_dates": [
-    {
-      "label": "Inspection Period Ends",
-      "value": "Thu, Dec 3",
-      "sub": "End of buyer's inspection period"
-    },
     {
       "label": "Loan Approval By",
       "value": "Sat, Dec 5",
       "sub": "Buyer's lender deadline"
+    },
+    {
+      "label": "Sign Your Documents",
+      "value": "Tue, Dec 8",
+      "sub": "10:00 am at Platinum Title"
     },
     {
       "label": "Closing",
@@ -50,15 +50,16 @@
         {
           "label": "Buyer's inspection period ends",
           "date": "Thu, Dec 3",
-          "status": "scheduled",
+          "status": "done",
           "start": "2026-12-03",
-          "note": "The buyer has until the end of this day to send any repair requests. If nothing comes in, we move ahead as-is.",
+          "note": "The buyer sent their repair request on Dec 2.",
           "info": "The buyer's deadline to finish inspections and ask for repairs or credits. After this, the inspection side of the deal is settled."
         },
         {
           "label": "Inspection resolution signed",
           "date": "TBD",
-          "status": "not_started"
+          "status": "in_progress",
+          "note": "The buyer's repair request came in Dec 2. We're going through it now and I'll walk you through your options."
         },
         {
           "label": "Agreed repairs completed",
@@ -121,10 +122,10 @@
           "date": "Tue, Dec 8 at 10:00 am",
           "status": "scheduled",
           "start": "2026-12-08T10:00",
-          "note": "Platinum Title, 10895 Lowell Ave, Suite 120, Overland Park, with Cristin Hartranft. Plan on about 45 minutes. Bring a photo ID.",
+          "note": "Platinum Title, 10895 Lowell Ave, Suite 100, Overland Park (APEX 2 Building), with Cristin Hartranft. Plan on about 45 minutes. Bring your driver's licenses and a blank check or account info for your proceeds.",
           "info": "Sellers can sign their side ahead of the closing date. The sale still officially closes on closing day.",
           "minutes": 45,
-          "location": "Platinum Title, 10895 Lowell Ave Suite 120, Overland Park, KS 66210"
+          "location": "Platinum Title, 10895 Lowell Ave Suite 100, Overland Park, KS 66210"
         },
         {
           "label": "Closing & possession",

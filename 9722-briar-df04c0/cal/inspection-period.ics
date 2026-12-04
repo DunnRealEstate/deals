@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9722-briar-df04c0-inspection-period@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Inspection period (9722 Briar St)
-DESCRIPTION:Every inspection needs to be done and sent to the sellers by this date. Pick your inspector and I'll get it all scheduled.
+DESCRIPTION:Done. Your repair request went to the sellers before the deadline.
 END:VEVENT
 END:VCALENDAR

@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-buyer-s-inspection-period-ends@dunnrealestate
-DTSTAMP:20261201T162052Z
+DTSTAMP:20261204T004023Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Buyer's inspection period ends (7210 W 85th St)
-DESCRIPTION:The buyer has until the end of this day to send any repair requests. If nothing comes in\, we move ahead as-is.
+DESCRIPTION:The buyer sent their repair request on Dec 2.
 END:VEVENT
 END:VCALENDAR
