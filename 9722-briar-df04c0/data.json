@@ -6,6 +6,11 @@
   "intro_text": "Here's everything between now and getting your keys. A lot of these dates don't exist yet, and that's normal this early. I'll fill them in as they land, so check back whenever you want to know where things stand.",
   "key_dates": [
     {
+      "label": "Parents' Walkthrough",
+      "value": "Sat, Dec 5",
+      "sub": "10:30 am at the house"
+    },
+    {
       "label": "Closing",
       "value": "Thu, Dec 31",
       "sub": "At Platinum Title, keys at funding"
@@ -46,14 +51,24 @@
         },
         {
           "label": "Inspection resolution signed",
-          "date": "TBD",
-          "status": "in_progress",
-          "note": "Your repair request went to the sellers' agent on Dec 1, asking for a credit to cover the items you flagged. She's reviewing it with the sellers now. Waiting on their response."
+          "date": "Thu, Dec 3",
+          "status": "done",
+          "note": "Signed. The sellers agreed.",
+          "start": "2026-12-03"
         },
         {
           "label": "Seller's agreed repairs completed",
           "date": "TBD",
           "status": "not_started"
+        },
+        {
+          "label": "Parents' walkthrough",
+          "date": "Sat, Dec 5 at 10:30 am",
+          "status": "scheduled",
+          "start": "2026-12-05T10:30",
+          "minutes": 60,
+          "location": "9722 Briar St, Overland Park, KS 66207",
+          "info": "A chance for your parents to see the house before closing."
         }
       ]
     },
