@@ -53,13 +53,8 @@
           "label": "Inspection resolution signed",
           "date": "Thu, Dec 3",
           "status": "done",
-          "note": "Signed. The sellers agreed.",
+          "note": "Signed. The sellers agreed to a credit at closing instead of making repairs, so you can handle the work on your own schedule after you move in.",
           "start": "2026-12-03"
-        },
-        {
-          "label": "Seller's agreed repairs completed",
-          "date": "TBD",
-          "status": "not_started"
         },
         {
           "label": "Parents' walkthrough",

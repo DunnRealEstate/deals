@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9722-briar-df04c0-inspection-resolution-signed@dunnrealestate
-DTSTAMP:20261204T004244Z
+DTSTAMP:20261204T004336Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Inspection resolution signed (9722 Briar St)
-DESCRIPTION:Signed. The sellers agreed.
+DESCRIPTION:Signed. The sellers agreed to a credit at closing instead of making repairs\, so you can handle the work on your own schedule after you move in.
 END:VEVENT
 END:VCALENDAR
