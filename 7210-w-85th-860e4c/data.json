@@ -2,14 +2,9 @@
   "side": "seller",
   "property_address": "7210 W 85th St, Overland Park, KS 66212",
   "client_names": "Katelyn & Stephen Bell",
-  "generated_date": "December 3, 2026",
+  "generated_date": "December 7, 2026",
   "intro_text": "We're under contract. This is everything between now and closing, what's done and what's coming. It's a quick one, about two and a half weeks, so I'll keep this updated as dates land. Check back whenever you want to know where things stand.",
   "key_dates": [
-    {
-      "label": "Loan Approval By",
-      "value": "Sat, Dec 5",
-      "sub": "Buyer's lender deadline"
-    },
     {
       "label": "Sign Your Documents",
       "value": "Tue, Dec 8",
@@ -57,15 +52,17 @@
         },
         {
           "label": "Inspection resolution signed",
-          "date": "TBD",
-          "status": "in_progress",
-          "note": "The buyer's repair request came in Dec 2. We're going through it now and I'll walk you through your options."
+          "date": "Sat, Dec 5",
+          "status": "done",
+          "note": "Signed. It includes a price adjustment and a tub/shower repair.",
+          "start": "2026-12-05"
         },
         {
           "label": "Agreed repairs completed",
-          "date": "Before closing",
-          "status": "not_started",
-          "note": "Only if repairs are part of the resolution. Keep receipts for anything that gets done."
+          "date": "Sat, Dec 5",
+          "status": "done",
+          "note": "Tub/shower repair is done and the receipt went to the buyer's agent. Hang on to your copy.",
+          "start": "2026-12-05"
         }
       ]
     },
@@ -87,9 +84,8 @@
         },
         {
           "label": "Buyer's loan approval",
-          "date": "By Sat, Dec 5",
-          "status": "not_started",
-          "start": "2026-12-05",
+          "date": "Pending",
+          "status": "in_progress",
           "note": "This one's on the buyer's lender. I'll update it as soon as I hear."
         },
         {

@@ -84,9 +84,8 @@
         },
         {
           "label": "Buyer's loan approval",
-          "date": "By Sat, Dec 5",
-          "status": "not_started",
-          "start": "2026-12-05",
+          "date": "Pending",
+          "status": "in_progress",
           "note": "This one's on the buyer's lender. I'll update it as soon as I hear."
         },
         {
