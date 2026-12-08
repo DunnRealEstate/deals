@@ -8,7 +8,7 @@
     {
       "label": "Appraisal",
       "value": "Tue, Dec 8",
-      "sub": "This morning at the house"
+      "sub": "At the house, nothing for you to do"
     },
     {
       "label": "Closing",
@@ -78,9 +78,9 @@
         },
         {
           "label": "Appraisal",
-          "date": "Tue, Dec 8 (morning)",
+          "date": "Tue, Dec 8",
           "status": "scheduled",
-          "note": "Klinger Home Loans ordered it and the appraiser is at the house this morning. Nothing for you to do. The report usually takes a few days.",
+          "note": "Klinger Home Loans ordered it and the appraiser is at the house today. Nothing for you to do. The report usually takes a few days.",
           "start": "2026-12-08",
           "location": "9722 Briar St, Overland Park, KS 66207"
         },
