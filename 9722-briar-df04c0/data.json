@@ -2,9 +2,14 @@
   "side": "buyer",
   "property_address": "9722 Briar St, Overland Park, KS 66207",
   "client_names": "Ryley & Sydney Haas",
-  "generated_date": "December 7, 2026",
+  "generated_date": "December 8, 2026",
   "intro_text": "Here's everything between now and getting your keys. A lot of these dates don't exist yet, and that's normal this early. I'll fill them in as they land, so check back whenever you want to know where things stand.",
   "key_dates": [
+    {
+      "label": "Appraisal",
+      "value": "Tue, Dec 8",
+      "sub": "At the house, nothing for you to do"
+    },
     {
       "label": "Closing",
       "value": "Thu, Dec 31",
@@ -73,9 +78,11 @@
         },
         {
           "label": "Appraisal",
-          "date": "TBD",
-          "status": "in_progress",
-          "note": "Klinger Home Loans got the green light to order it on Dec 5. Date TBD."
+          "date": "Tue, Dec 8",
+          "status": "scheduled",
+          "note": "Klinger Home Loans ordered it and the appraiser is at the house today. Nothing for you to do. The report usually takes a few days.",
+          "start": "2026-12-08",
+          "location": "9722 Briar St, Overland Park, KS 66207"
         },
         {
           "label": "Loan approval",
