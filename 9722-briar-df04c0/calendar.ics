@@ -26,14 +26,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9722-briar-df04c0-offer-accepted@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Offer accepted (9722 Briar St)
 END:VEVENT
 BEGIN:VEVENT
 UID:9722-briar-df04c0-earnest-money-delivered@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Earnest money delivered (9722 Briar St)
@@ -41,7 +41,7 @@ DESCRIPTION:$12\,000 to Continental Title.
 END:VEVENT
 BEGIN:VEVENT
 UID:9722-briar-df04c0-inspection-period@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Inspection period (9722 Briar St)
@@ -49,7 +49,7 @@ DESCRIPTION:Done. Your repair request went to the sellers before the deadline.
 END:VEVENT
 BEGIN:VEVENT
 UID:9722-briar-df04c0-inspections@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;TZID=America/Chicago:20261130T090000
 DTEND;TZID=America/Chicago:20261130T120000
 SUMMARY:Inspections (9722 Briar St)
@@ -58,7 +58,7 @@ LOCATION:9722 Briar St\, Overland Park\, KS 66207
 END:VEVENT
 BEGIN:VEVENT
 UID:9722-briar-df04c0-inspection-resolution-signed@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Inspection resolution signed (9722 Briar St)
@@ -66,7 +66,7 @@ DESCRIPTION:Signed. The sellers agreed to a credit at closing instead of making 
 END:VEVENT
 BEGIN:VEVENT
 UID:9722-briar-df04c0-parents-walkthrough@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;TZID=America/Chicago:20261205T103000
 DTEND;TZID=America/Chicago:20261205T113000
 SUMMARY:Parents' walkthrough (9722 Briar St)
@@ -74,16 +74,16 @@ LOCATION:9722 Briar St\, Overland Park\, KS 66207
 END:VEVENT
 BEGIN:VEVENT
 UID:9722-briar-df04c0-appraisal@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Appraisal (9722 Briar St)
-DESCRIPTION:Klinger Home Loans ordered it and the appraiser is at the house today. Nothing for you to do. The report usually takes a few days.
+DESCRIPTION:Done. Waiting on the report from Klinger Home Loans\, which usually takes a few days.
 LOCATION:9722 Briar St\, Overland Park\, KS 66207
 END:VEVENT
 BEGIN:VEVENT
 UID:9722-briar-df04c0-title-commitment@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Title commitment (9722 Briar St)
@@ -91,7 +91,7 @@ DESCRIPTION:Sarah sent it over. Nothing for you to sign.
 END:VEVENT
 BEGIN:VEVENT
 UID:9722-briar-df04c0-closing@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closing (9722 Briar St)

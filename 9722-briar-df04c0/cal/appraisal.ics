@@ -26,11 +26,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9722-briar-df04c0-appraisal@dunnrealestate
-DTSTAMP:20261208T151317Z
+DTSTAMP:20261209T153540Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Appraisal (9722 Briar St)
-DESCRIPTION:Klinger Home Loans ordered it and the appraiser is at the house today. Nothing for you to do. The report usually takes a few days.
+DESCRIPTION:Done. Waiting on the report from Klinger Home Loans\, which usually takes a few days.
 LOCATION:9722 Briar St\, Overland Park\, KS 66207
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-sign-your-closing-documents@dunnrealestate
-DTSTAMP:20261207T154829Z
+DTSTAMP:20261209T153540Z
 DTSTART;TZID=America/Chicago:20261208T100000
 DTEND;TZID=America/Chicago:20261208T104500
 SUMMARY:Sign your closing documents (7210 W 85th St)
-DESCRIPTION:Platinum Title\, 10895 Lowell Ave\, Suite 100\, Overland Park (APEX 2 Building)\, with Cristin Hartranft. Plan on about 45 minutes. Bring your driver's licenses and a blank check or account info for your proceeds.
+DESCRIPTION:Signed at Platinum Title with Cristin Hartranft. Nothing left for you to sign.
 LOCATION:Platinum Title\, 10895 Lowell Ave Suite 100\, Overland Park\, KS 66210
 END:VEVENT
 END:VCALENDAR
