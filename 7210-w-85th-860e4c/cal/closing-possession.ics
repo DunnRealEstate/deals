@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7210-w-85th-860e4c-closing-possession@dunnrealestate
-DTSTAMP:20261209T153540Z
+DTSTAMP:20261210T224519Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closing & possession (7210 W 85th St)
-DESCRIPTION:You already signed on Dec 8\, so there's nothing for you to attend. The buyer gets keys once their loan funds.
+DESCRIPTION:Closed and funded. The buyer has the keys.
 END:VEVENT
 END:VCALENDAR

@@ -2,8 +2,8 @@
   "side": "buyer",
   "property_address": "9722 Briar St, Overland Park, KS 66207",
   "client_names": "Ryley & Sydney Haas",
-  "generated_date": "December 9, 2026",
-  "intro_text": "Here's everything between now and getting your keys. A lot of these dates don't exist yet, and that's normal this early. I'll fill them in as they land, so check back whenever you want to know where things stand.",
+  "generated_date": "December 10, 2026",
+  "intro_text": "Here's everything between now and getting your keys. The appraisal and the loan are both done, so what's left is mostly closing-day stuff. I'll keep this updated, so check back whenever you want to know where things stand.",
   "key_dates": [
     {
       "label": "Closing",
@@ -75,15 +75,15 @@
           "label": "Appraisal",
           "date": "Tue, Dec 8",
           "status": "done",
-          "note": "Done. Waiting on the report from Klinger Home Loans, which usually takes a few days.",
+          "note": "Done and approved by Klinger Home Loans.",
           "start": "2026-12-08",
           "location": "9722 Briar St, Overland Park, KS 66207"
         },
         {
           "label": "Loan approval",
-          "date": "TBD",
-          "status": "in_progress",
-          "note": "Conditionally approved Dec 2. Klinger Home Loans is wrapping up the final items with you now."
+          "date": "Approved",
+          "status": "done",
+          "note": "Klinger Home Loans signed off on everything."
         },
         {
           "label": "Title commitment",
@@ -94,9 +94,10 @@
         },
         {
           "label": "Clear to close",
-          "date": "TBD",
-          "status": "not_started",
-          "note": "The lender's final sign-off. Once this comes in, we're basically there."
+          "date": "Thu, Dec 10",
+          "status": "done",
+          "note": "Clear to close came in. The loan is ready to fund on closing day.",
+          "start": "2026-12-10"
         },
         {
           "label": "Review your closing disclosure",

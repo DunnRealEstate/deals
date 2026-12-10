@@ -2,18 +2,13 @@
   "side": "seller",
   "property_address": "7210 W 85th St, Overland Park, KS 66212",
   "client_names": "Katelyn & Stephen Bell",
-  "generated_date": "December 9, 2026",
-  "intro_text": "We're under contract. This is everything between now and closing, what's done and what's coming. It's a quick one, about two and a half weeks, so I'll keep this updated as dates land. Check back whenever you want to know where things stand.",
+  "generated_date": "December 10, 2026",
+  "intro_text": "We're closed. The buyer's loan funded on Dec 10 and the house is officially sold. Thanks for trusting me with this one.",
   "key_dates": [
     {
-      "label": "Buyer's Walkthrough",
+      "label": "Closed",
       "value": "Thu, Dec 10",
-      "sub": "9:00 am, house should be empty"
-    },
-    {
-      "label": "Closing",
-      "value": "Thu, Dec 10",
-      "sub": "At Platinum Title, buyer gets keys at funding"
+      "sub": "Funded at Platinum Title"
     }
   ],
   "phases": [
@@ -84,14 +79,14 @@
         },
         {
           "label": "Buyer's loan approval",
-          "date": "Pending",
-          "status": "in_progress",
-          "note": "This one's on the buyer's lender. I'll update it as soon as I hear."
+          "date": "Approved",
+          "status": "done",
+          "note": "The buyer's lender approved the loan."
         },
         {
           "label": "Clear to close",
-          "date": "TBD",
-          "status": "not_started"
+          "date": "Before Thu, Dec 10",
+          "status": "done"
         }
       ]
     },
@@ -100,18 +95,18 @@
       "milestones": [
         {
           "label": "Utilities transferred out of your name",
-          "date": "Effective Thu, Dec 10",
-          "status": "not_started"
+          "date": "Thu, Dec 10",
+          "status": "done"
         },
         {
           "label": "Move out",
-          "date": "Before the final walkthrough",
-          "status": "not_started"
+          "date": "Done",
+          "status": "done"
         },
         {
           "label": "Buyer's final walkthrough",
           "date": "Thu, Dec 10 at 9:00 am",
-          "status": "scheduled",
+          "status": "done",
           "start": "2026-12-10T09:00",
           "minutes": 30,
           "location": "7210 W 85th St, Overland Park, KS 66212"
@@ -129,9 +124,9 @@
         {
           "label": "Closing & possession",
           "date": "Thu, Dec 10",
-          "status": "scheduled",
+          "status": "done",
           "start": "2026-12-10",
-          "note": "You already signed on Dec 8, so there's nothing for you to attend. The buyer gets keys once their loan funds."
+          "note": "Closed and funded. The buyer has the keys."
         }
       ]
     }
