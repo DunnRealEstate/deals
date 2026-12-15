@@ -2,12 +2,12 @@
   "side": "buyer",
   "property_address": "9722 Briar St, Overland Park, KS 66207",
   "client_names": "Ryley & Sydney Haas",
-  "generated_date": "December 10, 2026",
+  "generated_date": "December 15, 2026",
   "intro_text": "Here's everything between now and getting your keys. The appraisal and the loan are both done, so what's left is mostly closing-day stuff. I'll keep this updated, so check back whenever you want to know where things stand.",
   "key_dates": [
     {
       "label": "Closing",
-      "value": "Thu, Dec 31",
+      "value": "Thu, Dec 31 at 9:00 am",
       "sub": "At Platinum Title, keys at funding"
     }
   ],
@@ -124,11 +124,12 @@
         },
         {
           "label": "Closing",
-          "date": "Thu, Dec 31",
+          "date": "Thu, Dec 31 at 9:00 am",
           "status": "scheduled",
-          "note": "Platinum Title, 10895 Lowell Ave, Suite 120, Overland Park (APEX 2 Building). Time TBD. Plan on 45 minutes to an hour.",
-          "start": "2026-12-31",
-          "location": "Platinum Title, 10895 Lowell Ave Suite 120, Overland Park, KS 66210"
+          "note": "Platinum Title, 10895 Lowell Ave, Suite 120, Overland Park (APEX 2 Building). 9:00 am. Plan on 45 minutes to an hour, and bring a photo ID.",
+          "start": "2026-12-31T09:00",
+          "location": "Platinum Title, 10895 Lowell Ave Suite 120, Overland Park, KS 66210",
+          "minutes": 60
         },
         {
           "label": "Keys & possession",
