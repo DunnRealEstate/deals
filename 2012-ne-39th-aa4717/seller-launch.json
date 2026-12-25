@@ -45,6 +45,15 @@
      "note": "Monday, Dec 28 at 1:15 PM. Plan on up to 2 hours."
     },
     {
+     "label": "Decide on listing price",
+     "date": "Not started",
+     "done": false,
+     "in_progress": false,
+     "scheduled": false,
+     "jared_pays": false,
+     "note": "We'll go over the numbers together and settle on it before the paperwork."
+    },
+    {
      "label": "Sign seller paperwork",
      "date": "Not started",
      "done": false,
