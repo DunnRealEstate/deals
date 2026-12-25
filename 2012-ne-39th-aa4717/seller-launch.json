@@ -1,0 +1,186 @@
+{
+ "property_address": "2012 NE 39th St, Kansas City, MO 64116",
+ "seller_names": "Addison Campbell",
+ "generated_date": "December 25, 2026",
+ "intro_text": "The first three steps need to be finished before photos on Monday, Dec 28. The paperwork has to be done before we go Coming Soon on Wednesday, Dec 30. I'll update this page as we go.",
+ "phases": [
+  {
+   "name": "Pre-Listing Prep",
+   "sequential": true,
+   "milestones": [
+    {
+     "label": "De-clutter",
+     "date": "In progress",
+     "done": false,
+     "in_progress": true,
+     "scheduled": false,
+     "jared_pays": false,
+     "note": ""
+    },
+    {
+     "label": "Remove all dog-related items",
+     "date": "In progress",
+     "done": false,
+     "in_progress": true,
+     "scheduled": false,
+     "jared_pays": false,
+     "note": "Bowls, toys, kennels, all of it."
+    },
+    {
+     "label": "Clean the home",
+     "date": "In progress",
+     "done": false,
+     "in_progress": true,
+     "scheduled": false,
+     "jared_pays": false,
+     "note": ""
+    },
+    {
+     "label": "Professional photography",
+     "date": "Scheduled",
+     "done": false,
+     "in_progress": false,
+     "scheduled": true,
+     "jared_pays": true,
+     "note": "Monday, Dec 28 at 1:15 PM. Plan on up to 2 hours."
+    },
+    {
+     "label": "Sign seller paperwork",
+     "date": "Not started",
+     "done": false,
+     "in_progress": false,
+     "scheduled": false,
+     "jared_pays": false,
+     "note": "Needs to be done before Coming Soon on Wednesday, Dec 30."
+    },
+    {
+     "label": "Fill out seller's disclosure",
+     "date": "Not started",
+     "done": false,
+     "in_progress": false,
+     "scheduled": false,
+     "jared_pays": false,
+     "note": "Needs to be done before Coming Soon on Wednesday, Dec 30."
+    },
+    {
+     "label": "Approve MLS listing",
+     "date": "Not started",
+     "done": false,
+     "in_progress": false,
+     "scheduled": false,
+     "jared_pays": false,
+     "note": ""
+    },
+    {
+     "label": "Listed as \"Coming Soon\" on MLS",
+     "date": "Scheduled",
+     "done": false,
+     "in_progress": false,
+     "scheduled": true,
+     "jared_pays": false,
+     "note": "Wednesday, Dec 30."
+    },
+    {
+     "label": "Sign installed & lockbox placed",
+     "date": "Not started",
+     "done": false,
+     "in_progress": false,
+     "scheduled": false,
+     "jared_pays": false,
+     "note": ""
+    },
+    {
+     "label": "Listing goes live (MLS)",
+     "date": "Scheduled",
+     "done": false,
+     "in_progress": false,
+     "scheduled": true,
+     "jared_pays": false,
+     "note": "Saturday, Jan 2."
+    }
+   ]
+  },
+  {
+   "name": "Listing to Under Contract",
+   "milestones": [
+    {
+     "label": "Showings begin",
+     "date": "Saturday, Jan 2",
+     "note": ""
+    },
+    {
+     "label": "Open house",
+     "date": "TBD",
+     "note": "If we decide to do one"
+    },
+    {
+     "label": "Offer deadline",
+     "date": "TBD",
+     "note": "If we decide to do one"
+    },
+    {
+     "label": "Accepted offer / under contract",
+     "date": "TBD",
+     "note": "I'll update this page as soon as we have an accepted offer."
+    }
+   ]
+  }
+ ],
+ "checklist1_title": "Getting Your Home Photo-Ready",
+ "checklist1_items": [
+  "Store extra or out-of-place items in unfinished spaces that won't be photographed - closets, garage, storage rooms",
+  "Broom clean every room - floors swept, no visible dust or debris",
+  "Clear kitchen countertops completely (small appliances, dish racks, mail, everything off)",
+  "Clear bathroom counters and vanities (toiletries, toothbrushes, towels put away)",
+  "Remove all magnets, photos, and clutter from the fridge",
+  "Clear any leaves or snow from the walkways, and make sure nothing is parked in the driveway",
+  "Make every bed",
+  "Open all blinds/curtains and turn on every light for bright, even photos",
+  "Put away all dog items: bowls, toys, leashes, beds, and kennels",
+  "Hide trash cans and recycling bins from view"
+ ],
+ "checklist2_title": "Getting Your Home Show-Ready",
+ "checklist2_items": [
+  "Deep clean the entire home before the first showing - and hold that standard for every showing after",
+  "Quick wipe-down of kitchen counters and bathrooms before each showing",
+  "Make all beds and tidy common areas",
+  "Take out the trash",
+  "Sweep or vacuum high-traffic floors",
+  "Keep the walkways and driveway clear, including snow and ice, for the whole time the home is listed",
+  "Have a plan for pets during every showing, with bowls, toys, and kennels out of sight",
+  "Turn on lights and open blinds before each showing",
+  "Secure valuables, medications, and personal documents before each showing"
+ ],
+ "note_text": "All dates are estimates and may shift based on inspection results, financing, and buyer timelines. I'll update this page as things firm up - no need to track any of this yourself.",
+ "agent_name": "Jared Dunn",
+ "brokerage": "Real Broker",
+ "agent_email": "jared@jareddunn.com",
+ "agent_phone": "(785) 766-5087",
+ "vendors": [
+  {
+   "role": "House Cleaning",
+   "name": "Fernanda Melo",
+   "contact": "(913) 257-6442"
+  },
+  {
+   "role": "Junk Removal",
+   "name": "Cut Rate Junk Removal / Eric",
+   "contact": "(913) 961-6219"
+  },
+  {
+   "role": "Lawn Care",
+   "name": "Edy's Lawn Care",
+   "contact": "(913) 226-2452"
+  },
+  {
+   "role": "Handyman",
+   "name": "Jose Does it All / Jose",
+   "contact": "(816) 785-5452"
+  },
+  {
+   "role": "Painting",
+   "name": "Daniel Munoz",
+   "contact": "(913) 915-0281"
+  }
+ ]
+}
