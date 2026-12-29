@@ -6,6 +6,11 @@
   "intro_text": "Here's everything between now and getting your keys. The appraisal and the loan are both done, so what's left is mostly closing-day stuff. I'll keep this updated, so check back whenever you want to know where things stand.",
   "key_dates": [
     {
+      "label": "Final walkthrough",
+      "value": "Wed, Dec 30 at 10:00 am",
+      "sub": "At the house"
+    },
+    {
       "label": "Closing",
       "value": "Thu, Dec 31 at 9:00 am",
       "sub": "At Platinum Title, keys at funding"
@@ -118,9 +123,12 @@
         },
         {
           "label": "Final walkthrough",
-          "date": "TBD",
-          "status": "not_started",
-          "note": "Usually the day before or the morning of closing. We'll make sure the house is in the same shape you remember it."
+          "date": "Wed, Dec 30 at 10:00 am",
+          "status": "scheduled",
+          "note": "The day before closing. We'll make sure the house is in the same shape you remember it.",
+          "start": "2026-12-30T10:00",
+          "minutes": 30,
+          "location": "9722 Briar St, Overland Park, KS 66207"
         },
         {
           "label": "Closing",
@@ -134,7 +142,8 @@
         {
           "label": "Keys & possession",
           "date": "At funding",
-          "status": "not_started"
+          "status": "not_started",
+          "note": "The sellers are leaving their keys in the kitchen. They're yours once the loan funds."
         }
       ]
     }
