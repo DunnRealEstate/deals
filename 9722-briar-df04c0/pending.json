@@ -4,13 +4,7 @@
   "client_names": "Ryley & Sydney Haas",
   "generated_date": "December 15, 2026",
   "intro_text": "Here's everything between now and getting your keys. The appraisal and the loan are both done, so what's left is mostly closing-day stuff. I'll keep this updated, so check back whenever you want to know where things stand.",
-  "key_dates": [
-    {
-      "label": "Closing",
-      "value": "Thu, Dec 31 at 9:00 am",
-      "sub": "At Platinum Title, keys at funding"
-    }
-  ],
+  "key_dates": [],
   "phases": [
     {
       "name": "Contract & Inspections",
@@ -67,9 +61,9 @@
       "milestones": [
         {
           "label": "Homeowners insurance secured",
-          "date": "Before closing",
-          "status": "not_started",
-          "note": "Send the policy to your lender once it's bound."
+          "date": "Done",
+          "status": "done",
+          "note": "Bound and sent to your lender."
         },
         {
           "label": "Appraisal",
@@ -101,9 +95,9 @@
         },
         {
           "label": "Review your closing disclosure",
-          "date": "At least 3 days before closing",
-          "status": "not_started",
-          "note": "Your final numbers. Read it when it lands and send me anything that looks off."
+          "date": "Done",
+          "status": "done",
+          "note": "Reviewed before closing."
         }
       ]
     },
@@ -128,8 +122,8 @@
         {
           "label": "Closing",
           "date": "Thu, Dec 31 at 9:00 am",
-          "status": "scheduled",
-          "note": "Platinum Title, 10895 Lowell Ave, Suite 100, Overland Park (APEX 2 Building). 9:00 am. Plan on 45 minutes to an hour, and bring a photo ID.",
+          "status": "done",
+          "note": "Done. Platinum Title, 10895 Lowell Ave, Suite 100, Overland Park.",
           "start": "2026-12-31T09:00",
           "location": "Platinum Title, 10895 Lowell Ave Suite 100, Overland Park, KS 66210",
           "minutes": 60
@@ -137,8 +131,8 @@
         {
           "label": "Keys & possession",
           "date": "At funding",
-          "status": "not_started",
-          "note": "The sellers are leaving their keys in the kitchen. They're yours once the loan funds."
+          "status": "done",
+          "note": "They're yours."
         }
       ]
     }
